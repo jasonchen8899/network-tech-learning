@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="网络技术学习笔记、Cisco 路由交换、安全技术与 EVE-NG 实验指南。">
+  <title>NetLab · 网络技术学习中心</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NetLab 首页">
+      <span class="brand-mark">N</span>
+      <span>NetLab<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#topics">学习主题</a>
+      <a href="#labs">实验室</a>
+      <a href="#roadmap">学习路线</a>
+      <a href="#resources">资源</a>
+    </nav>
+    <a class="header-cta" href="#roadmap">开始学习 <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> NETWORK ENGINEERING KNOWLEDGE BASE</div>
+        <h1>把网络知识，<br><span>变成真正的能力。</span></h1>
+        <p class="hero-lead">从基础原理到企业级网络实战。系统整理路由、交换、安全和网络虚拟化知识，用实验验证每一个关键概念。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#topics">探索学习主题 <span>→</span></a>
+          <a class="button button-secondary" href="#labs">查看实验环境</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>系统化知识</span></div>
+          <div><strong>02</strong><span>动手实验</span></div>
+          <div><strong>03</strong><span>持续积累</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="抽象网络拓扑示意图">
+        <div class="visual-glow"></div>
+        <div class="network-card">
+          <div class="network-top"><span class="status-dot"></span> LAB TOPOLOGY <span class="topology-tag">LIVE CONCEPT</span></div>
+          <svg viewBox="0 0 520 340" role="img" aria-label="路由器、交换机和终端组成的网络拓扑">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+            </defs>
+            <g stroke="url(#lineGrad)" stroke-width="2" fill="none" opacity=".8">
+              <path d="M260 72 L130 155 L80 260 M260 72 L390 155 L440 260 M130 155 L260 230 L390 155"/>
+              <path d="M260 230 L260 300" stroke-dasharray="5 6"/>
+            </g>
+            <g fill="#101f36" stroke="#60a5fa" stroke-width="2">
+              <rect x="211" y="36" width="98" height="60" rx="12"/>
+              <rect x="82" y="125" width="96" height="60" rx="12"/>
+              <rect x="342" y="125" width="96" height="60" rx="12"/>
+              <rect x="211" y="200" width="98" height="60" rx="12"/>
+            </g>
+            <g fill="#dbeafe" font-size="12" font-family="Arial" text-anchor="middle">
+              <text x="260" y="62" font-weight="bold">CORE</text><text x="260" y="80" fill="#93c5fd">L3 ROUTER</text>
+              <text x="130" y="151" font-weight="bold">SW-01</text><text x="130" y="169" fill="#93c5fd">ACCESS</text>
+              <text x="390" y="151" font-weight="bold">SW-02</text><text x="390" y="169" fill="#93c5fd">DISTRIBUTION</text>
+              <text x="260" y="226" font-weight="bold">FIREWALL</text><text x="260" y="244" fill="#93c5fd">SECURITY</text>
+            </g>
+            <g fill="#22d3ee">
+              <circle cx="80" cy="260" r="8"/><circle cx="440" cy="260" r="8"/><circle cx="260" cy="300" r="8"/>
+            </g>
+            <g fill="#9fb3cc" font-size="11" font-family="Arial" text-anchor="middle">
+              <text x="80" y="282">CLIENT</text><text x="440" y="282">SERVER</text><text x="260" y="324">WAN / INTERNET</text>
+            </g>
+            <g fill="#60a5fa"><circle cx="260" cy="72" r="4"/><circle cx="130" cy="155" r="4"/><circle cx="390" cy="155" r="4"/><circle cx="260" cy="230" r="4"/></g>
+          </svg>
+          <div class="network-footer"><span>● 4 NETWORK NODES</span><span>ROUTING · SWITCHING · SECURITY</span></div>
+        </div>
+        <div class="floating-chip chip-a"><span>↗</span> OSPF</div>
+        <div class="floating-chip chip-b"><span>⌘</span> VLAN</div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="网站内容概览">
+      <div><strong>Routing</strong><span>路由技术</span></div>
+      <div><strong>Switching</strong><span>交换技术</span></div>
+      <div><strong>Security</strong><span>网络安全</span></div>
+      <div><strong>Virtual Lab</strong><span>虚拟实验</span></div>
+    </section>
+
+    <section class="section topics-section" id="topics">
+      <div class="section-heading">
+        <div><div class="section-kicker">LEARNING CATEGORIES</div><h2>核心学习主题</h2></div>
+        <p>按技术领域组织知识，从协议原理、配置方法到故障排查，逐步建立完整的网络工程知识体系。</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card" href="#routing">
+          <div class="topic-icon blue">⇄</div><div class="card-label">01 / ROUTING</div>
+          <h3>路由技术</h3><p>理解路由选择、动态路由协议与网络互联。</p>
+          <div class="tag-list"><span>OSPF</span><span>BGP</span><span>EIGRP</span><span>静态路由</span></div>
+          <span class="card-arrow">↗</span>
+        </a>
+        <a class="topic-card" href="#switching">
+          <div class="topic-icon cyan">▦</div><div class="card-label">02 / SWITCHING</div>
+          <h3>交换技术</h3><p>构建稳定、高效、可扩展的二层和三层网络。</p>
+          <div class="tag-list"><span>VLAN</span><span>STP</span><span>EtherChannel</span><span>HSRP</span></div>
+          <span class="card-arrow">↗</span>
+        </a>
+        <a class="topic-card" href="#security">
+          <div class="topic-icon violet">⬡</div><div class="card-label">03 / SECURITY</div>
+          <h3>网络安全</h3><p>学习防火墙策略、访问控制与安全架构。</p>
+          <div class="tag-list"><span>ACL</span><span>ASA / FTD</span><span>Palo Alto</span><span>VPN</span></div>
+          <span class="card-arrow">↗</span>
+        </a>
+        <a class="topic-card" href="#labs">
+          <div class="topic-icon green">⌘</div><div class="card-label">04 / VIRTUAL LAB</div>
+          <h3>虚拟化实验</h3><p>使用虚拟实验平台搭建拓扑，验证配置与协议行为。</p>
+          <div class="tag-list"><span>EVE-NG</span><span>VMware</span><span>Wireshark</span></div>
+          <span class="card-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="dark-section" id="labs">
+      <div class="section lab-layout">
+        <div class="lab-copy">
+          <div class="section-kicker light-kicker">HANDS-ON PRACTICE</div>
+          <h2>实验驱动学习。<br><span>让每个知识点都可验证。</span></h2>
+          <p>通过虚拟设备搭建接近真实企业环境的网络拓扑。记录配置步骤、验证命令、预期结果和常见故障，让实验成果成为可复用的技术笔记。</p>
+          <a class="button button-primary" href="#resources">查看实验资源 <span>→</span></a>
+        </div>
+        <div class="lab-list">
+          <div class="lab-item"><span class="lab-number">LAB 01</span><div><h3>OSPF 多区域实验</h3><p>邻居关系、区域设计、LSA 与路由汇总</p></div><span class="lab-status">基础 / 进阶</span></div>
+          <div class="lab-item"><span class="lab-number">LAB 02</span><div><h3>VLAN 与 STP</h3><p>Trunk、根桥选举、链路冗余与收敛</p></div><span class="lab-status">基础</span></div>
+          <div class="lab-item"><span class="lab-number">LAB 03</span><div><h3>BGP 路由策略</h3><p>邻居建立、属性控制、路由过滤</p></div><span class="lab-status">进阶</span></div>
+          <div class="lab-item"><span class="lab-number">LAB 04</span><div><h3>防火墙安全策略</h3><p>区域、策略规则、NAT 与 VPN</p></div><span class="lab-status">进阶</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-heading">
+        <div><div class="section-kicker">YOUR LEARNING PATH</div><h2>建议学习路线</h2></div>
+        <p>先掌握基础，再理解协议机制，最后通过综合实验提升设计与排障能力。</p>
+      </div>
+      <div class="roadmap">
+        <div class="road-step"><div class="step-index">01</div><div><span class="step-time">FOUNDATION</span><h3>网络基础</h3><p>OSI / TCP-IP、IPv4/IPv6、子网划分、ARP、基础交换。</p></div></div>
+        <div class="road-step"><div class="step-index">02</div><div><span class="step-time">CORE NETWORK</span><h3>路由与交换</h3><p>VLAN、STP、OSPF、BGP、冗余网关与网络设计。</p></div></div>
+        <div class="road-step"><div class="step-index">03</div><div><span class="step-time">SECURITY</span><h3>网络安全</h3><p>ACL、防火墙、NAT、VPN、威胁防护与安全策略。</p></div></div>
+        <div class="road-step"><div class="step-index">04</div><div><span class="step-time">PRACTICE</span><h3>综合实验与排障</h3><p>搭建多设备拓扑，分析抓包结果，整理故障排查流程。</p></div></div>
+      </div>
+    </section>
+
+    <section class="resources-section" id="resources">
+      <div class="section resource-inner">
+        <div><div class="section-kicker">QUICK REFERENCE</div><h2>常用学习资源</h2><p>从官方文档开始，结合实验与技术社区持续更新知识。</p></div>
+        <div class="resource-links">
+          <a href="https://www.cisco.com/c/en/us/support/index.html" target="_blank" rel="noopener"><span class="resource-symbol">C</span><span><strong>Cisco 技术支持</strong><small>产品文档、配置指南与技术资料</small></span><b>↗</b></a>
+          <a href="https://www.eve-ng.net/" target="_blank" rel="noopener"><span class="resource-symbol">E</span><span><strong>EVE-NG 官方网站</strong><small>网络仿真实验平台与文档</small></span><b>↗</b></a>
+          <a href="https://www.wireshark.org/docs/" target="_blank" rel="noopener"><span class="resource-symbol">W</span><span><strong>Wireshark 文档</strong><small>网络协议分析与抓包参考</small></span><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NetLab<span class="brand-dot">.</span></span></a>
+    <p>网络技术学习中心 · Learn. Lab. Troubleshoot.</p>
+    <span>© <span id="year"></span> NetLab. Built for learning.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
